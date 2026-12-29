@@ -1,54 +1,39 @@
-![logo](https://github.com/Fahad-Jameel/Fahad-Jameel/blob/main/Banner-Introduction-to-3D-Animation.webp)
+# Hi, I'm Fahad Jameel
 
-<!--
-**Fahad-Jameel/Fahad-Jameel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack software engineer building multi-tenant SaaS products and AI agents.**
 
-Here are some ideas to get you started:
+I work mostly on the backend with Python/FastAPI, Java/Spring Boot, Node.js and PostgreSQL, and build front ends in React and TypeScript. Right now I'm building LangGraph agents and retrieval (RAG) into a live SaaS platform. Before that I worked on products in healthcare and game distribution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<h1 align="center">Hi 👋, I'm Fahad</h1>
-<h3 align="center">I'm a developer</h3> 
-<img align="right" alt="coding" width="400" src="https://raw.githubusercontent.com/mikalyh/mikalyh/main/assets/ngoding.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fahad-jameel&label=Profile%20views&color=0e75b6&style=flat" alt="fahad-jameel" /> </p>
+📍 Islamabad, Pakistan, open to relocation
 
-<p align="left"> <a href="https://twitter.com/faahadjameel" target="blank"><img src="https://img.shields.io/twitter/follow/faahadjameel?logo=twitter&style=for-the-badge" alt="faahadjameel" /></a> </p>
+[Portfolio](https://fahadjameel.netlify.app) · [LinkedIn](https://linkedin.com/in/fahad-jameel) · [Email](mailto:Faahadjameel@gmail.com)
 
-- 📫 How to reach me **Faahadjameel@gmail.com**
+## What I work on
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/faahadjameel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="faahadjameel" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/fahad-jameel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fahad-jameel" height="30" width="40" /></a>
-<a href="https://instagram.com/faahadjameel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="faahadjameel" height="30" width="40" /></a>
-</p>
+- **Multi-tenant SaaS:** database-per-tenant and schema-per-tenant isolation, role-based access and tenant-scoped login
+- **AI agents and search:** LangGraph agents that respect a product's existing permissions, and RAG with pgvector and PostgreSQL full-text search
+- **Payments and real time:** Stripe order flows, WebSockets, and voice and video calling with LiveKit
+- **Security:** OAuth2, JWT, MFA, encryption and HIPAA technical safeguards
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+## Selected projects
 
-<div class="stats" align="center">
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **Connectify** | Team messaging and calling app, with call signaling, push delivery with retries, and an in-memory fallback for when Redis is down | React Native, Node.js, Socket.IO, LiveKit, Redis |
+| **Jobfuse** | Job search index with connectors for 78 hiring platforms, scheduled refresh and removal of duplicate postings | FastAPI, PostgreSQL, Redis, Meilisearch, Next.js |
+| **DASPER** | Classifies disaster type and damage severity from photos | Python, PyTorch, EfficientNet-B4, Flask |
+| **Traffic Monitoring** | Detects, tracks and counts vehicles in video and estimates their speed | YOLOv8, Faster R-CNN, OpenCV |
 
+## Tools
 
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Java, TypeScript, JavaScript, SQL |
+| Backend | FastAPI, Spring Boot, Node.js, Express, NestJS, SQLAlchemy |
+| AI | LangGraph, RAG, pgvector, OpenAI API, PyTorch, OpenCV |
+| Frontend | React, Next.js, React Native, Redux Toolkit, Tailwind CSS |
+| Data and cloud | PostgreSQL, Redis, MongoDB, Docker, Azure, AWS, GitHub Actions |
 
-  ![Fahad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fahad-Jameel&hide=stars&count_private=true&count_public=true&show_icons=true&theme=algolia&border_radius=20)
-  
-  ![GitHub Streak](https://streak-stats.demolab.com?user=Fahad-Jameel&count_private=true&theme=algolia&border_radius=20)
-  ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fahad-Jameel&size_weight=1&count_weight=0&layout=compact&size_show_icons=true&theme=algolia&border_radius=20 )
+## Education
 
-</div>
-
-
-
-
-
-
-
-
-
+BS Computer Science, FAST National University (NUCES), Islamabad
