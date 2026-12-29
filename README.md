@@ -1,12 +1,21 @@
 # Hi, I'm Fahad Jameel
 
-**Full-stack software engineer building multi-tenant SaaS products and AI agents.**
+**Full-stack software engineer at Almubader Solutions, building multi-tenant SaaS products and AI agents.**
 
-I work mostly on the backend with Python/FastAPI, Java/Spring Boot, Node.js and PostgreSQL, and build front ends in React and TypeScript. Right now I'm building LangGraph agents and retrieval (RAG) into a live SaaS platform. Before that I worked on products in healthcare and game distribution.
+I work mostly on the backend with Python/FastAPI, Java/Spring Boot, Node.js and PostgreSQL, and build front ends in React and TypeScript. At Almubader Solutions I'm building LangGraph agents and retrieval (RAG) into a live SaaS platform. Before that I worked on healthcare and game distribution products at Mi6 Global.
 
 📍 Islamabad, Pakistan, open to relocation
 
 [Portfolio](https://fahadjameel.netlify.app) · [LinkedIn](https://linkedin.com/in/fahad-jameel) · [Email](mailto:Faahadjameel@gmail.com)
+
+## Experience
+
+| Company | Role | Dates |
+| --- | --- | --- |
+| **Almubader Solutions** | Software Developer (Mid-Level) | Aug 2026 – Present |
+| **Mi6 Global** | Software Developer | Jun 2025 – Aug 2026 |
+| **Lancers** (freelance) | Full-Stack Developer | Aug 2024 – May 2025 |
+| **DSPORTSHUB** | Web Application Developer | Jun 2024 – Aug 2024 |
 
 ## What I work on
 
